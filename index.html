@@ -1,0 +1,608 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MatriMint | Secure milestone payments for wedding vendors</title>
+<link rel="icon" type="image/svg+xml" href="matrimint-logo-light.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Geist+Mono:wght@400;500&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="container nav-inner">
+    <div class="logo">
+      <svg width="36" height="28" viewBox="0 0 30 24" fill="none" aria-hidden="true">
+        <circle cx="11" cy="12" r="6.4" stroke="var(--ink)" stroke-width="2"/>
+        <circle cx="19" cy="12" r="6.4" stroke="var(--accent)" stroke-width="2"/>
+      </svg>
+      MatriMint
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="#vendors">For Vendors</a>
+      <a href="#how">How it works</a>
+      <a href="#couples">For Couples</a>
+      <a href="http://app.matrimint.com/login/" class="nav-mobile-signin">Sign in</a>
+    </div>
+    <div class="nav-right" style="display:flex;align-items:center;gap:10px;">
+      <a href="http://app.matrimint.com/login/" class="nav-signin">Sign in</a>
+      <a href="http://app.matrimint.com/signup/" class="nav-cta">Join as Vendor →</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <svg class="icon-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Built for the 2026/2027 wedding season</div>
+      <h1>Get paid <em>on time,</em><br>every wedding.</h1>
+      <p class="hero-sub">
+        From the engagement ring to the last sparkler send-off, MatriMint secures wedding payments upfront and releases funds the moment milestones are met. No more chasing balances the Monday after the reception.
+      </p>
+      <div class="hero-actions">
+        <a href="#cta" class="btn-primary">Get paid on time
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#how" class="btn-secondary">See how MatriMint works</a>
+      </div>
+      <div class="trust-row">
+        <div><strong>$0</strong> to join</div>
+        <div class="trust-divider"></div>
+        <div><strong>1.9%</strong> per transaction</div>
+        <div class="trust-divider"></div>
+        <div><strong>Immediate</strong> payouts</div>
+        <div class="trust-divider"></div>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          Payments by <strong>Stripe</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO VISUAL: payment card -->
+    <div class="hero-visual">
+      <div class="card card-main">
+        <div class="card-header">
+          <div>
+            <div class="card-label">Booking #VW-04821</div>
+            <div style="font-family:'Fraunces',serif;font-size:17px;margin-top:4px;">Florist × Bride & Groom</div>
+          </div>
+          <div class="card-status">Funds secured</div>
+        </div>
+        <div class="card-amount">$4,850<span style="font-size:22px;color:var(--muted);"> .00</span></div>
+        <div class="card-amount-sub">Secured for delivery · Saturday, June 14</div>
+        <div class="timeline">
+          <div class="timeline-row">
+            <div class="step-dot done">✓</div>
+            <div>Deposit secured</div>
+            <div class="timeline-amt">$1,455</div>
+          </div>
+          <div class="timeline-row">
+            <div class="step-dot done">✓</div>
+            <div>Mockup approved</div>
+            <div class="timeline-amt">$1,455</div>
+          </div>
+          <div class="timeline-row">
+            <div class="step-dot active">3</div>
+            <div>Delivery confirmation</div>
+            <div class="timeline-amt">$1,940</div>
+          </div>
+          <div class="timeline-row muted">
+            <div class="step-dot">4</div>
+            <div>Funds release on approval</div>
+            <div class="timeline-amt"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card card-mini-1">
+        <div class="mini-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L3 7v6c0 5 4 9 9 10 5-1 9-5 9-10V7l-9-5z"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <div class="mini-title">Chargeback shield</div>
+        <div class="mini-sub">Payment conflicts handled so you can stay focused on your work</div>
+      </div>
+
+      <div class="card card-mini-2">
+        <div class="mini-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+        </div>
+        <div class="mini-title">Instant payouts</div>
+        <div class="mini-sub">Funds released the moment a milestone is approved</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- VENDOR CATEGORIES -->
+<section class="categories">
+  <div class="container">
+    <div class="cat-label">Trusted by every kind of wedding pro</div>
+    <div class="cat-grid">
+      <div class="cat-track">
+      <div class="cat">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+        </div>
+        <div class="cat-name">Photographers</div>
+      </div>
+      <div class="cat">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6"/><path d="M9 5l3-3 3 3"/><circle cx="12" cy="14" r="7"/><path d="M12 9v5l3 2"/></svg>
+        </div>
+        <div class="cat-name">Planners</div>
+      </div>
+      <div class="cat">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C9 5 8 8 8 11a4 4 0 008 0c0-3-1-6-4-9z"/><path d="M5 22h14"/><path d="M7 22v-4h10v4"/></svg>
+        </div>
+        <div class="cat-name">Florists</div>
+      </div>
+      <div class="cat">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18"/><path d="M5 11V7a7 7 0 0114 0v4"/><path d="M5 11v6a4 4 0 004 4h6a4 4 0 004-4v-6"/></svg>
+        </div>
+        <div class="cat-name">Caterers</div>
+      </div>
+      <div class="cat">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21V12h6v9"/><path d="M3 21h18"/></svg>
+        </div>
+        <div class="cat-name">Venues</div>
+      </div>
+      <div class="cat">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        </div>
+        <div class="cat-name">DJs & Bands</div>
+      </div>
+      <div class="cat">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        </div>
+        <div class="cat-name">Bakers</div>
+      </div>
+      <div class="cat">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 6 1-4.5 4.5 1 6.5L12 17l-5.5 3 1-6.5L3 9l6-1z"/></svg>
+        </div>
+        <div class="cat-name">Officiants</div>
+      </div>
+      <div class="cat">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M7 13c-2 1-3 3-3 6h16c0-3-1-5-3-6"/><circle cx="12" cy="8" r="2"/></svg>
+        </div>
+        <div class="cat-name">HMUA</div>
+      </div>
+      <div class="cat">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><circle cx="12" cy="14" r="4"/><path d="M9 4h6l1 3H8z"/></svg>
+        </div>
+        <div class="cat-name">Videographers</div>
+      </div>
+      <div class="cat">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M8 6V4h8v2"/></svg>
+        </div>
+        <div class="cat-name">Rentals</div>
+      </div>
+      <div class="cat">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M7 21h10"/><path d="M12 17v4"/></svg>
+        </div>
+        <div class="cat-name">Stationers</div>
+      </div>
+      <!-- Duplicate set for seamless mobile auto-scroll -->
+      <div class="cat cat-dup" aria-hidden="true">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+        </div>
+        <div class="cat-name">Photographers</div>
+      </div>
+      <div class="cat cat-dup" aria-hidden="true">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6"/><path d="M9 5l3-3 3 3"/><circle cx="12" cy="14" r="7"/><path d="M12 9v5l3 2"/></svg>
+        </div>
+        <div class="cat-name">Planners</div>
+      </div>
+      <div class="cat cat-dup" aria-hidden="true">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C9 5 8 8 8 11a4 4 0 008 0c0-3-1-6-4-9z"/><path d="M5 22h14"/><path d="M7 22v-4h10v4"/></svg>
+        </div>
+        <div class="cat-name">Florists</div>
+      </div>
+      <div class="cat cat-dup" aria-hidden="true">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18"/><path d="M5 11V7a7 7 0 0114 0v4"/><path d="M5 11v6a4 4 0 004 4h6a4 4 0 004-4v-6"/></svg>
+        </div>
+        <div class="cat-name">Caterers</div>
+      </div>
+      <div class="cat cat-dup" aria-hidden="true">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21V12h6v9"/><path d="M3 21h18"/></svg>
+        </div>
+        <div class="cat-name">Venues</div>
+      </div>
+      <div class="cat cat-dup" aria-hidden="true">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        </div>
+        <div class="cat-name">DJs & Bands</div>
+      </div>
+      <div class="cat cat-dup" aria-hidden="true">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        </div>
+        <div class="cat-name">Bakers</div>
+      </div>
+      <div class="cat cat-dup" aria-hidden="true">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 6 1-4.5 4.5 1 6.5L12 17l-5.5 3 1-6.5L3 9l6-1z"/></svg>
+        </div>
+        <div class="cat-name">Officiants</div>
+      </div>
+      <div class="cat cat-dup" aria-hidden="true">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M7 13c-2 1-3 3-3 6h16c0-3-1-5-3-6"/><circle cx="12" cy="8" r="2"/></svg>
+        </div>
+        <div class="cat-name">HMUA</div>
+      </div>
+      <div class="cat cat-dup" aria-hidden="true">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><circle cx="12" cy="14" r="4"/><path d="M9 4h6l1 3H8z"/></svg>
+        </div>
+        <div class="cat-name">Videographers</div>
+      </div>
+      <div class="cat cat-dup" aria-hidden="true">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M8 6V4h8v2"/></svg>
+        </div>
+        <div class="cat-name">Rentals</div>
+      </div>
+      <div class="cat cat-dup" aria-hidden="true">
+        <div class="cat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M7 21h10"/><path d="M12 17v4"/></svg>
+        </div>
+        <div class="cat-name">Stationers</div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VENDORS SECTION -->
+<section id="vendors" class="vendors-section">
+  <div class="section-head">
+    <div class="section-eyebrow">Built for vendors</div>
+    <h2>Stop chasing invoices.<br>Start <em>booking with confidence.</em></h2>
+    <p>Every wedding vendor knows the pain: deposits that vanish, final payments that drag, and chargebacks months after the cake was cut. MatriMint fixes all three.</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature">
+      <div class="feature-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+      </div>
+      <h3>Funds secured before you start</h3>
+      <p>The full contract amount is collected and secured before you load a single piece of equipment. No more "the check is in the mail."</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <h3>Milestone-based payouts</h3>
+      <p>Define the deliverables. We release funds automatically as each one is met: deposits, proofs, day-of, and final delivery.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+      </div>
+      <h3>Payment conflicts, handled</h3>
+      <p>If a payment issue arises, MatriMint steps in so you never have to fight for what you're owed. Keep your focus on the wedding, not the invoice.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+      </div>
+      <h3>Instant payouts</h3>
+      <p>Once a milestone is approved, funds are released to your account immediately. No 30-day net terms, no chasing.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3>Chargeback protection</h3>
+      <p>Couples can't reverse a charge six months later. Once a milestone clears, the funds are yours, permanently.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 014-4h4a4 4 0 014 4v2"/><path d="M16 3.13a4 4 0 010 7.75"/><path d="M21 21v-2a4 4 0 00-3-3.87"/></svg>
+      </div>
+      <h3>Verified-vendor badge</h3>
+      <p>Once approved, you earn the MatriMint badge on your listing. Couples filter for it, and it converts.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-eyebrow">How MatriMint works</div>
+      <h2>Four steps.<br><em>Zero awkward money conversations.</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-circle">01</div>
+        <h4>Couple books you</h4>
+        <p>They sign your contract through MatriMint and submit the full payment up front, secured by Stripe, before the date is confirmed.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle">02</div>
+        <h4>Milestones are set</h4>
+        <p>You and the couple agree on payment milestones: deposit, mockup, day-of, delivery. We track them automatically.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle">03</div>
+        <h4>You deliver the work</h4>
+        <p>Do what you do best. As each milestone is approved (or auto-approved after 48 hours), funds release to your account.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle">04</div>
+        <h4>Get paid instantly</h4>
+        <p>Funds are released to your account the moment each milestone is approved. Final balance clears when the wedding wraps.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-num"><em>32%</em></div>
+        <div class="stat-label">of vendors report late or missed payments</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">$<em>4.2</em>k</div>
+        <div class="stat-label">average outstanding balance per wedding</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num"><em>0</em></div>
+        <div class="stat-label">chargebacks on MatriMint-secured contracts</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonial-section">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-eyebrow">Real talk from the field</div>
+      <h2>From the people who've <em>been ghosted</em> before.</h2>
+    </div>
+    <div class="testimonial-grid">
+      <div class="quote-card">
+        <div class="quote-mark">"</div>
+        <div class="quote-text">I shot a 200-guest wedding last fall. Three months later, the couple was still "looking into" the final $3,400. With MatriMint, it would've cleared the Monday after.</div>
+        <div class="quote-attr">
+          <div class="quote-avatar">AR</div>
+          <div>
+            <div class="quote-name">Wedding Photographer</div>
+            <div class="quote-role">Bay Area</div>
+          </div>
+        </div>
+      </div>
+      <div class="quote-card">
+        <div class="quote-mark">"</div>
+        <div class="quote-text">Florals are the worst for cash flow. I'm paying wholesale Monday for an event I won't be paid for until June. Milestone payments mean I can actually order the peonies.</div>
+        <div class="quote-attr">
+          <div class="quote-avatar">MJ</div>
+          <div>
+            <div class="quote-name">Florist</div>
+            <div class="quote-role">Hudson Valley</div>
+          </div>
+        </div>
+      </div>
+      <div class="quote-card">
+        <div class="quote-mark">"</div>
+        <div class="quote-text">We do 80 weddings a year. Even a 2% chargeback rate is six figures gone. Knowing the payment is collected up front changes how I plan the season.</div>
+        <div class="quote-attr">
+          <div class="quote-avatar">DK</div>
+          <div>
+            <div class="quote-name">Catering Director</div>
+            <div class="quote-role">New York</div>
+          </div>
+        </div>
+      </div>
+      <div class="quote-card">
+        <div class="quote-mark">"</div>
+        <div class="quote-text">I stopped chasing balances over text the week of the wedding. That alone is worth the fee. My couples actually thank me for it.</div>
+        <div class="quote-attr">
+          <div class="quote-avatar">SP</div>
+          <div>
+            <div class="quote-name">Wedding Planner</div>
+            <div class="quote-role">Brooklyn</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WEDDING DAY TIMELINE -->
+<section class="wedday-section">
+  <div class="container wedday-grid">
+    <div class="wedday-text">
+      <div class="section-eyebrow" style="text-align:left;">A Saturday in June</div>
+      <h2 style="font-family:'Fraunces',serif;font-size:clamp(34px,4.5vw,52px);line-height:1.05;letter-spacing:-0.03em;font-weight:400;margin-bottom:18px;">One wedding. <em style="color:var(--accent);font-style:italic;">Eleven payments.</em><br>Zero awkward conversations.</h2>
+      <p style="font-size:17px;color:var(--ink-soft);line-height:1.55;">
+        Here's what a typical MatriMint-secured wedding looks like behind the scenes, with funds releasing in real time as each vendor delivers their part of the day.
+      </p>
+      <div style="margin-top:24px;font-family:'Geist Mono',monospace;font-size:12px;color:var(--muted);letter-spacing:0.05em;">
+        JUNE WEDDING · HUDSON VALLEY · 06.14.2026
+      </div>
+    </div>
+    <div class="wedday-list">
+      <div class="wedday-item released">
+        <div class="wedday-time">9:30 AM</div>
+        <div class="wedday-body">
+          <div class="wedday-vendor">Hair & makeup arrives</div>
+          <div class="wedday-detail">Bridal suite: bride + 6 bridesmaids. Trial completed two weeks prior.</div>
+          <div class="wedday-pay">Released · $1,850</div>
+        </div>
+      </div>
+      <div class="wedday-item released">
+        <div class="wedday-time">11:00 AM</div>
+        <div class="wedday-body">
+          <div class="wedday-vendor">Florals delivered & installed</div>
+          <div class="wedday-detail">Ceremony arch, 14 reception centerpieces, bouquets and boutonnières.</div>
+          <div class="wedday-pay">Released · $4,850</div>
+        </div>
+      </div>
+      <div class="wedday-item released">
+        <div class="wedday-time">12:00 PM</div>
+        <div class="wedday-body">
+          <div class="wedday-vendor">Photographer on site</div>
+          <div class="wedday-detail">Getting-ready coverage begins. Second shooter confirmed.</div>
+          <div class="wedday-pay">Milestone 3 of 4 · $1,700</div>
+        </div>
+      </div>
+      <div class="wedday-item released">
+        <div class="wedday-time">2:30 PM</div>
+        <div class="wedday-body">
+          <div class="wedday-vendor">Catering load-in</div>
+          <div class="wedday-detail">Kitchen prep + bar setup for 140 guests. Tasting completed in April.</div>
+          <div class="wedday-pay">Released · $12,200</div>
+        </div>
+      </div>
+      <div class="wedday-item released">
+        <div class="wedday-time">4:00 PM</div>
+        <div class="wedday-body">
+          <div class="wedday-vendor">Ceremony begins</div>
+          <div class="wedday-detail">Officiant confirmed. DJ runs processional + ceremony audio.</div>
+          <div class="wedday-pay">Released · $800</div>
+        </div>
+      </div>
+      <div class="wedday-item released">
+        <div class="wedday-time">10:30 PM</div>
+        <div class="wedday-body">
+          <div class="wedday-vendor">Reception wraps</div>
+          <div class="wedday-detail">Final balances clear for venue, DJ, and catering on day-of completion.</div>
+          <div class="wedday-pay">Released · $22,150</div>
+        </div>
+      </div>
+      <div class="wedday-item">
+        <div class="wedday-time">Mon AM</div>
+        <div class="wedday-body">
+          <div class="wedday-vendor">Photo gallery delivered</div>
+          <div class="wedday-detail">Final 25% of photography fee auto-releases on gallery upload.</div>
+          <div class="wedday-pay">Pending · $1,700</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COUPLES SECTION -->
+<section id="couples" class="couples-section">
+  <div class="container couples-grid">
+    <div>
+      <div class="section-head couples-head">
+        <div class="section-eyebrow">For the couple</div>
+        <h2 style="margin-bottom:18px;">Pay with <em>protection,</em> not anxiety.</h2>
+        <p>Couples get the same guarantee on the other side. No more handing over five-figure deposits and hoping for the best.</p>
+      </div>
+      <ul class="couples-list">
+        <li>
+          <span class="check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span>Funds only release when you confirm the work was delivered as promised.</span>
+        </li>
+        <li>
+          <span class="check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span>Vendor disappears? We refund your deposit. Full stop.</span>
+        </li>
+        <li>
+          <span class="check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span>Pay across the engagement on a schedule, with no balloon payments the week of.</span>
+        </li>
+        <li>
+          <span class="check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span>Every vendor on MatriMint is verified, insured, and contractually backed.</span>
+        </li>
+      </ul>
+    </div>
+    <div class="couples-visual">
+      <div class="receipt-head">
+        <div>
+          <div class="receipt-title">June 14, 2026</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:4px;">The Couple · Hudson Valley</div>
+        </div>
+        <div class="receipt-id">#WED-2104</div>
+      </div>
+      <div class="receipt-line"><span>Venue</span><span>$18,500</span></div>
+      <div class="receipt-line"><span>Catering</span><span>$12,200</span></div>
+      <div class="receipt-line"><span>Photography</span><span>$6,800</span></div>
+      <div class="receipt-line"><span>Florals</span><span>$4,850</span></div>
+      <div class="receipt-line"><span>DJ</span><span>$2,400</span></div>
+      <div class="receipt-total"><span>Secured for vendors</span><span>$44,750</span></div>
+      <div style="display:flex;align-items:center;gap:8px;margin-top:18px;font-size:12px;color:var(--accent);">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        Released only on your approval
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta" class="cta">
+  <div class="cta-inner">
+    <div class="section-eyebrow">Get started today</div>
+    <h2>Start getting paid <em>the right way.</em></h2>
+    <p>Join MatriMint and take the stress out of wedding payments. Free to list, no contracts, cancel any time.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+      <a href="http://app.matrimint.com/signup/" class="btn-primary" style="font-size:16px;padding:16px 30px;">
+        Secure your next booking
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    <div class="cta-note">Free to join. 1.9% per transaction. No monthly fees.</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-inner">
+    <div class="logo">
+      <svg width="36" height="28" viewBox="0 0 30 24" fill="none" aria-hidden="true">
+        <circle cx="11" cy="12" r="6.4" stroke="var(--ink)" stroke-width="2"/>
+        <circle cx="19" cy="12" r="6.4" stroke="var(--accent)" stroke-width="2"/>
+      </svg>
+      MatriMint
+    </div>
+    <ul class="footer-links">
+      <li><a href="#">For Vendors</a></li>
+      <li><a href="#">For Couples</a></li>
+      <li><a href="#">Security</a></li>
+      <li><a href="#">Terms</a></li>
+      <li><a href="#">Privacy</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="footer-copy">© 2026 MatriMint, Inc.</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
